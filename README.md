@@ -10,7 +10,6 @@ Utilidad de escritorio todo-en-uno para **Windows 10 y Windows 11** diseñada pa
 
 
 * **Ver todas las versiones:** [Sección de Releases](https://github.com/ByronPatrickEscobar/gammasoft-optimizador/releases)
-* **Tamaño:** 11.52 MB (12,075,261 bytes)
 * **Sistema operativo:** Windows 10 / Windows 11 (64 bits)
 
 ---
