@@ -6,6 +6,8 @@ Utilidad de escritorio todo-en-uno para **Windows 10 y Windows 11** diseñada pa
 ## Descarga oficial (v1.0.0)
 
 * **Instalador Windows:** [Descargar Setup_Gammasoft_Optimizador_v1.0.0.exe](https://github.com/ByronPatrickEscobar/gammasoft-optimizador/releases/download/v1.0.0/Setup_Gammasoft_Optimizador_v1.0.0.exe)
+* * **Versión Portable (Sin instalación):** [Descargar Gammasoft_Optimizador_v1.0.0_Portable.zip](https://github.com) *(12.91 MB — descomprimir y ejecutar `GAMMASOFT_OPTIMIZADOR.exe`)*
+
 
 * **Ver todas las versiones:** [Sección de Releases](https://github.com/ByronPatrickEscobar/gammasoft-optimizador/releases)
 * **Tamaño:** 11.52 MB (12,075,261 bytes)
