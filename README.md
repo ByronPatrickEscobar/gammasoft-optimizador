@@ -14,8 +14,8 @@ Utilidad de escritorio todo-en-uno para **Windows 10 y Windows 11** diseñada pa
 
 ---
 
-> [!NOTE]
-> **Nota sobre la advertencia de Windows Defender SmartScreen:**
+> [!NOTA]
+> **Sobre la advertencia de Windows Defender SmartScreen:**
 > Al tratarse de un proyecto independiente recién publicado y sin certificado digital comercial, Windows puede mostrar la pantalla *"Windows protegió su PC"* la primera vez que lo ejecutes. La aplicación ha sido analizada y verificada como segura (**0/61 detecciones** en VirusTotal). Para abrirla con normalidad, haz clic en **"Más información"** y luego en **"Ejecutar de todas formas"**.
 
 ---
